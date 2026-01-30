@@ -1,0 +1,13 @@
+Name,Unit,BaseValue,BaseUnit,Type
+Cup,cup,236.588,ml,volume
+Tablespoon,tbsp,14.7868,ml,volume
+Teaspoon,tsp,4.9289,ml,volume
+Milliliter,mL,1,ml,volume
+Liter,L,1000,ml,volume
+Quart,qrt,946.353,ml,volume
+Pint,pnt,473.176,ml,volume
+Gallon,gal,3785.41,ml,volume
+Kilogram,kg,1000,g,mass
+Pound,lb,453.592,g,mass
+Gram,g,1,g,mass
+Ounce,oz,28.3495,g,mass

@@ -1,0 +1,5 @@
+*.git
+*.tar
+*.gz
+*.class
+.DS_Store

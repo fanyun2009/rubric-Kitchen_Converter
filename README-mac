@@ -1,0 +1,21 @@
+1. 从 Adoptium 官网下载 Mac 版本的 Temurin JDK 17（.pkg安装包）：https://adoptium.net/temurin/releases/?version=17
+双击安装包，按引导完成安装；
+2. docker --version 显示docker版本；docker info 弹出docker界面
+3. 构建 Docker 镜像：./build_docker.sh  **docker报错找不到eclipse-temurin:17-jdk**   
+启动 Docker 容器： ./run_docker.sh
+
+4.解决3布的问题 拉取eclipse-temurin:17-jdk镜像到本地Docker
+docker pull eclipse-temurin:17-jdk
+将拉取的镜像保存为tar包
+docker save -o ~/b1076_pre/temurin17.tar eclipse-temurin:17-jdk
+
+temurin17.tar移动到项目根目录
+mv /Users/galaxy/temurin17.tar /Users/galaxy/Downloads/b1076_pre
+5. 编译运行
+javac Main.java
+java Main
+> 1 kg
+. Loaded 1.0 kg
+> to g
+. 1.0 kg = 1000.0000 g
+> exit
